@@ -5,12 +5,12 @@
     "version : 変えたら必ず書き換える（開発用パネルに出る。どの版が届いているか見分けるため）。",
     "config : 調整値を上書きする。名前と型は config.js の DEFAULTS と同じ（例 itemPriceBase は数）。",
     "experiments : A/B テストを丸ごと差し替える（書かなければアプリの中のまま）。[{ id, param, variants: {群: 値} , weights? }]。[] で全部止める。",
-    "schedule : 期間限定イベント。from〜to のあいだだけ set の値になる（to ちょうどで終わる）。時刻は +09:00 をつけて日本時間で書く。banner があればホームに出る（言語ごと、なければ ja）。enabled: false で止める。",
+    "schedule : 期間限定イベント。from〜to のあいだだけ set の値になる（to ちょうどで終わる）。時刻は +09:00 をつけて日本時間で書く。banner があればホームに出る（言語ごと。その言語がなければ、日本語以外は en、en もなければ ja）。enabled: false で止める。",
     "seasons : 月ごとの季節アルバム。\"2027-01\": { theme, tasks, reward }。書いた項目だけ変わる。theme は絵がある 12 種（shogatsu setsubun hina hanami koi tsuyu tanabata matsuri tsukimi momiji takibi yuki）。tasks は 9 個 { type, goal }、type は clear perfect close break trap nohint days。reward は coins hints hearts unlimitedMin items。",
-    "notices : お知らせ。{ id, title, body, from?, to? }。id は二度と使い回さない（読んだかどうかを id で覚える）。title・body は言語ごとに書ける。",
+    "notices : お知らせ。{ id, title, body, from?, to? }。id は二度と使い回さない（読んだかどうかを id で覚える）。title・body は言語ごとに書ける（ja en zh-Hans zh-Hant ko es pt）。ない言語は en、en もなければ ja が出る。",
     "新しい遊び方・新しい季節の絵・新しいアイテムはここでは足せない（アプリの更新が要る）。"
   ],
-  "version": "2026-12-04a",
+  "version": "2026-12-13a",
   "config": {},
   "schedule": [
     {
@@ -18,16 +18,37 @@
       "enabled": false,
       "from": "2026-12-12T00:00:00+09:00",
       "to": "2026-12-15T00:00:00+09:00",
-      "set": { "coinPerStar": 20 },
-      "banner": { "ja": "週末はコイン 2 倍！", "en": "Double coins this weekend!" }
+      "set": {
+        "coinPerStar": 20
+      },
+      "banner": {
+        "ja": "週末はコイン 2 倍！",
+        "en": "Double coins this weekend!",
+        "zh-Hans": "周末金币翻倍！",
+        "zh-Hant": "週末金幣翻倍！",
+        "ko": "주말에는 코인 2배!",
+        "es": "¡Monedas dobles este fin de semana!",
+        "pt": "Moedas em dobro neste fim de semana!"
+      }
     },
     {
       "id": "sample-item-sale",
       "enabled": false,
       "from": "2026-12-31T00:00:00+09:00",
       "to": "2027-01-04T00:00:00+09:00",
-      "set": { "itemPriceBase": 200, "itemPriceMult": 2 },
-      "banner": { "ja": "年末年始はアイテムがお得", "en": "New Year item sale" }
+      "set": {
+        "itemPriceBase": 200,
+        "itemPriceMult": 2
+      },
+      "banner": {
+        "ja": "年末年始はアイテムがお得",
+        "en": "New Year item sale",
+        "zh-Hans": "年末年初道具特惠",
+        "zh-Hant": "年末年初道具特惠",
+        "ko": "연말연시 아이템 할인",
+        "es": "Oferta de objetos de Año Nuevo",
+        "pt": "Promoção de itens de Ano-Novo"
+      }
     }
   ],
   "seasons": {},
@@ -35,8 +56,24 @@
     {
       "id": "n-2026-12-04-remote",
       "from": "2026-12-04T00:00:00+09:00",
-      "title": { "ja": "お知らせが届くようになりました", "en": "News now arrives here" },
-      "body": { "ja": "イベントやお知らせは、ここに出ます。", "en": "Events and news will show up here." }
+      "title": {
+        "ja": "お知らせが届くようになりました",
+        "en": "News now arrives here",
+        "zh-Hans": "现在可以在这里收到公告了",
+        "zh-Hant": "現在可以在這裡收到公告了",
+        "ko": "이제 여기에서 소식을 받을 수 있습니다",
+        "es": "Ahora las noticias llegan aquí",
+        "pt": "Agora as novidades chegam aqui"
+      },
+      "body": {
+        "ja": "イベントやお知らせは、ここに出ます。",
+        "en": "Events and news will show up here.",
+        "zh-Hans": "活动和公告会显示在这里。",
+        "zh-Hant": "活動和公告會顯示在這裡。",
+        "ko": "이벤트와 소식은 여기에 표시됩니다.",
+        "es": "Los eventos y las noticias aparecerán aquí.",
+        "pt": "Eventos e novidades vão aparecer aqui."
+      }
     }
   ]
 }
