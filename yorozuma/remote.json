@@ -10,7 +10,7 @@
     "notices : お知らせ。{ id, title, body, from?, to? }。id は二度と使い回さない（読んだかどうかを id で覚える）。title・body は言語ごとに書ける（ja en zh-Hans zh-Hant ko es pt）。ない言語は en、en もなければ ja が出る。",
     "新しい遊び方・新しい季節の絵・新しいアイテムはここでは足せない（アプリの更新が要る）。"
   ],
-  "version": "2026-12-13a",
+  "version": "2026-12-16a",
   "config": {},
   "schedule": [
     {
@@ -54,25 +54,25 @@
   "seasons": {},
   "notices": [
     {
-      "id": "n-2026-12-04-remote",
-      "from": "2026-12-04T00:00:00+09:00",
+      "id": "n-2026-12-16-welcome",
+      "from": "2026-12-16T00:00:00+09:00",
       "title": {
-        "ja": "お知らせが届くようになりました",
-        "en": "News now arrives here",
-        "zh-Hans": "现在可以在这里收到公告了",
-        "zh-Hant": "現在可以在這裡收到公告了",
-        "ko": "이제 여기에서 소식을 받을 수 있습니다",
-        "es": "Ahora las noticias llegan aquí",
-        "pt": "Agora as novidades chegam aqui"
+        "ja": "よろず間屋敷へようこそ",
+        "en": "Welcome to Yorozu Manor",
+        "zh-Hans": "欢迎来到万间宅邸",
+        "zh-Hant": "歡迎來到萬間宅邸",
+        "ko": "요로즈 저택에 오신 것을 환영합니다",
+        "es": "Bienvenido a la Mansión Yorozu",
+        "pt": "Bem-vindo à Mansão Yorozu"
       },
       "body": {
-        "ja": "イベントやお知らせは、ここに出ます。",
-        "en": "Events and news will show up here.",
-        "zh-Hans": "活动和公告会显示在这里。",
-        "zh-Hant": "活動和公告會顯示在這裡。",
-        "ko": "이벤트와 소식은 여기에 표시됩니다.",
-        "es": "Los eventos y las noticias aparecerán aquí.",
-        "pt": "Eventos e novidades vão aparecer aqui."
+        "ja": "遊んでくれてありがとうございます。季節のイベントやお知らせは、ここでお伝えします。",
+        "en": "Thanks for playing! Seasonal events and news will be posted here.",
+        "zh-Hans": "感谢游玩！季节活动和公告会在这里通知。",
+        "zh-Hant": "感謝遊玩！季節活動和公告會在這裡通知。",
+        "ko": "플레이해 주셔서 감사합니다! 계절 이벤트와 소식은 여기에서 알려 드립니다.",
+        "es": "¡Gracias por jugar! Aquí anunciaremos los eventos de temporada y las novedades.",
+        "pt": "Obrigado por jogar! Os eventos sazonais e as novidades serão anunciados aqui."
       }
     }
   ]
